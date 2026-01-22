@@ -1,0 +1,5 @@
+flask
+flask-cors
+qdrant-client
+sentence-transformers
+python-dotenv
